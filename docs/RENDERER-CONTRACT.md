@@ -24,6 +24,8 @@ own `.d.ts`:
   conformance harness;
 - `gods-eye-view/render/motion`: where a moving icon is drawn at a time;
 - `gods-eye-view/render/iconSegment`: icon motion segments;
+- `gods-eye-view/render/iconTrueSize`: true-size icon smooth-max, handoff
+  thresholds, wall-clock dissolve and far-zoom glyph/view cross-fade maths;
 - `gods-eye-view/render/recession`: how a set that recedes shrinks and
   fades its items toward the limb;
 - `gods-eye-view/render/windStreamlines`: the wind field's streamlines;
@@ -201,7 +203,12 @@ optional:
 - `SetSpec.drawOrder` stacks sets drawn over depth: a higher one draws over
   a lower one and is picked first; equal ones keep the order they were
   made in. The Cesium port stacks opaque icons and points by it;
-  translucent ones blend order-independently there.
+  translucent ones blend order-independently there. A line set with a
+  negative `drawOrder` (and no explicit `blend`) draws alpha-blended after
+  opaque passes and before the translucent pass (so icons' translucent
+  edges, halos, recession and focus fades composite over trails instead of
+  mixing in OIT), and gates its `depthFail` pass on surface depth so icons
+  and 3D models never trigger dimmed ghost trails across themselves.
 - A rectangle shape's `rotation` (radians counter-clockwise) turns it about
   its centre in longitude and latitude, as a KML ground overlay turns, and
   its image fill turns with it. The Cesium port drapes image fills too, each
@@ -860,7 +867,8 @@ software rasterizer such as SwiftShader draws the glow line differently.
 It has only the members the scenes need.
 
 Some behaviour is only drawn, so the logic checks cannot see it: course
-easing (`courseGlide`), view sheets (`viewSheets`), and a hidden row keeping
+easing (`courseGlide`), view sheets (`viewSheets`), true-size icon handoffs
+(`iconTrueSize`), and a hidden row keeping
 its eased course. The stub keeps no drawn course. These checks still need
 scenes that capture an icon mid-turn or from an oblique angle. Height
 queries that count a set (`includeInHeightQueries`) are not checked either:
