@@ -11,6 +11,7 @@
  * @module ui/placeNames
  */
 import { msg, t } from '../i18n/index.js';
+import wonderPresets from '../../wonder/presets.json' with { type: 'json' };
 
 // The preset cities (CITY_POIS names, kept in step by placeNames.test.mjs),
 // and Los Angeles, which voice results name for the analyst's region scopes.
@@ -26,6 +27,8 @@ const PLACE_NAME_KEYS = new Map(
     msg('Washington DC'),
     msg('Tallinn'),
     msg('Los Angeles'),
+    // Wonder Origins presets keep their own names in every language.
+    ...wonderPresets.presets.map((preset) => preset.name),
   ].map((key) => [key, key]),
 );
 
