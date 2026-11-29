@@ -1,0 +1,15 @@
+{
+  "$comment": "Static, read-only snapshot of the AI team 24-hour rotation stack. Refresh with the steps in wonder/README.md. No private financial figures belong here.",
+  "snapshotAt": "2026-11-28T18:10:00-06:00",
+  "source": {
+    "name": "Airtable Task Board (base app7lNTtz4cqIMKbd, table tbllo5tGuRR24JyjO), rows GROK-ROT24-20261128-*",
+    "note": "Rows are packets queued for each agent's next session. A row is not a claim that the agent is on shift. Nothing is complete until Muse confirms."
+  },
+  "rows": [
+    { "id": "GROK-ROT24-20261128-01", "agent": "Muse", "lane": "JARVIS / Sparky", "status": "BLOCKED", "due": "2026-12-04", "task": "QA confirmation queue (June r4, Phase 1 gate)", "next": "Blocked in Muse's file; June's C4 and C5 returns have since been filed, so the block is likely clear for Muse's next session." },
+    { "id": "GROK-ROT24-20261128-02", "agent": "Dot", "lane": "JARVIS / Sparky", "status": "QUEUED", "due": "2026-12-04", "task": "Sparky build-lane coordination", "next": "Coordinate the proposed roadmap (Phase 1 Dec 4, Origins alpha Dec 11, packaged demo Dec 18, demo-ready Dec 22)." },
+    { "id": "GROK-ROT24-20261128-04", "agent": "Claude", "lane": "JARVIS / Sparky", "status": "QUEUED", "due": "2026-12-01", "task": "June r4 code review and implementation", "next": "Stop on fallback server, Stop across restarts, caption bleed, remaining partials." },
+    { "id": "GROK-ROT24-20261128-05", "agent": "Gemini", "lane": "JARVIS / Sparky", "status": "READY FOR REVIEW", "due": "2026-12-04", "task": "Installer review plus canon/brief long-context review", "next": "Awaiting Muse acceptance. Flags pinned gemini-2.5-flash strings to update before Dec 1, 2026." }
+  ],
+  "missing": "GROK-ROT24-20261128-03 did not come back from the Task Board search; it is left out rather than guessed."
+}

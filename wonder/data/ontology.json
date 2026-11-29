@@ -1,0 +1,667 @@
+{
+ "$comment": "Inside God's Eye: the living AI's brain as a graph. Every node and link cites the document it comes from. Nothing here is invented; positions are drawn by the app.",
+ "asOf": "2026-11-28",
+ "sources": {
+  "ONT": {
+   "title": "CLAUDE-ONTOLOGY-20261125-01 Return v1 (Jarvis ontology fit-check)",
+   "url": "https://docs.google.com/document/d/1LZfc-1svBDhd5uCxV50p4P3BmfzQYTetp7C6nuTDVqo/edit"
+  },
+  "UPD": {
+   "title": "TEAM UPDATE: Jarvis ontology (2026-11-25), section 3",
+   "url": "https://docs.google.com/document/d/1vQLU53vIakdkoyEkZ6X-ZJGmPyHd0g57iD-gEBQo-IA/edit"
+  },
+  "CAP": {
+   "title": "Sparky capillary network report, 360-degree pass (Grok, Nov 28 2026)",
+   "url": "https://docs.google.com/document/d/1M9SNsBCvTe_g0xuMRy1gVwsCDITWB22RD9dy9grSgTk/edit"
+  },
+  "ROS": {
+   "title": "jarvis/roster.py (STAGED persona roster)",
+   "url": "https://drive.google.com/file/d/1RIvyJ0oozWUpwMmVHEe5j0bNCP88_dgX/view"
+  },
+  "ROT": {
+   "title": "Airtable Task Board rows GROK-ROT24-20261128-*",
+   "url": "https://airtable.com/app7lNTtz4cqIMKbd/tbllo5tGuRR24JyjO"
+  },
+  "BEN": {
+   "title": "M-BENCHMARK-20261124-01 Maximum-Spec Benchmark Law (Muse), found by title only",
+   "url": "https://docs.google.com/document/d/1GHldj1tbW9DjbV1hnGCNyAVatv2cs9xGDtcEs_D3m-o/edit"
+  }
+ },
+ "groups": {
+  "core": "Jarvis core",
+  "persona": "Personas",
+  "agent": "AI team",
+  "data": "Data sources",
+  "boundary": "Boundaries",
+  "network": "Sparky network",
+  "seat": "Strategy seats"
+ },
+ "nodes": [
+  {
+   "id": "jarvis",
+   "group": "core",
+   "label": "Jarvis",
+   "note": "Retrieval-backed assistant; acting tiebreaker seat in the strategy table.",
+   "src": [
+    "UPD",
+    "CAP"
+   ]
+  },
+  {
+   "id": "core-graph",
+   "group": "data",
+   "label": "Sanitized Core graph",
+   "note": "Snapshot S7: 160 real nodes, 2 boundary markers, 357 links. Freshness: 85 checked, 56 stale, 15 access-blocked, 4 conflicted.",
+   "src": [
+    "ONT"
+   ]
+  },
+  {
+   "id": "hub-corpus",
+   "group": "data",
+   "label": "Hub accepted corpus",
+   "note": "QA-accepted returns, Handover Pack and standards registers, admitted by manifest.",
+   "src": [
+    "UPD",
+    "ONT"
+   ]
+  },
+  {
+   "id": "admission",
+   "group": "core",
+   "label": "Admission manifest",
+   "note": "Four statuses proposed: QA ACCEPTED, STANDARD, INDEX, DESIGNATED (Devin designates).",
+   "src": [
+    "ONT"
+   ]
+  },
+  {
+   "id": "retrieval",
+   "group": "core",
+   "label": "Retrieval (CAP-3)",
+   "note": "Keyword search over SQLite FTS5 in Node; sandbox: 36/36 right source first, 10/12 abstained. Needs a second answerability step.",
+   "src": [
+    "ONT"
+   ]
+  },
+  {
+   "id": "screen",
+   "group": "boundary",
+   "label": "Privacy screen",
+   "note": "Pattern screen is a backstop; family, health and legal material are kept out by series exclusion and a denylist.",
+   "src": [
+    "ONT"
+   ]
+  },
+  {
+   "id": "never-enter",
+   "group": "boundary",
+   "label": "Never-enter classes",
+   "note": "No private, financial, legal, health, family-private or credential material enters Jarvis's ontology.",
+   "src": [
+    "UPD"
+   ]
+  },
+  {
+   "id": "private-wall",
+   "group": "boundary",
+   "label": "Private lane wall",
+   "note": "Boundary marker in the Core graph.",
+   "src": [
+    "ONT"
+   ]
+  },
+  {
+   "id": "work-wall",
+   "group": "boundary",
+   "label": "Work lane wall",
+   "note": "Boundary marker in the Core graph.",
+   "src": [
+    "ONT"
+   ]
+  },
+  {
+   "id": "covenant",
+   "group": "boundary",
+   "label": "Covenant",
+   "note": "Every build is locked in service to humans and humanity; checked and receipted on each acceptance list.",
+   "src": [
+    "CAP"
+   ]
+  },
+  {
+   "id": "benchmark",
+   "group": "boundary",
+   "label": "Benchmark law",
+   "note": "Maximum-Spec Benchmark Law (Muse). Located by title; contents not summarized here.",
+   "src": [
+    "BEN"
+   ]
+  },
+  {
+   "id": "p-june",
+   "group": "persona",
+   "label": "June persona",
+   "note": "Core persona, designed voice, workforce mode.",
+   "src": [
+    "ROS"
+   ]
+  },
+  {
+   "id": "p-jarvis",
+   "group": "persona",
+   "label": "Jarvis persona",
+   "note": "Core persona, designed voice, workforce mode. Wake word: Hey Jarvis.",
+   "src": [
+    "ROS"
+   ]
+  },
+  {
+   "id": "p-sparky",
+   "group": "persona",
+   "label": "Sparky persona",
+   "note": "Core persona, stock voice, fast mode. Voices are stock or designed only, never cloned.",
+   "src": [
+    "ROS"
+   ]
+  },
+  {
+   "id": "muse",
+   "group": "agent",
+   "label": "Muse",
+   "note": "Team lead for Core + Jarvis; QA gate. Nothing is complete without Muse.",
+   "src": [
+    "ONT",
+    "ROT"
+   ]
+  },
+  {
+   "id": "dot",
+   "group": "agent",
+   "label": "Dot",
+   "note": "Coordination; dated build-out sequence.",
+   "src": [
+    "UPD",
+    "ROT"
+   ]
+  },
+  {
+   "id": "claude",
+   "group": "agent",
+   "label": "Claude",
+   "note": "Ontology fit-check; June r4 code review.",
+   "src": [
+    "UPD",
+    "ROT"
+   ]
+  },
+  {
+   "id": "gemini",
+   "group": "agent",
+   "label": "Gemini",
+   "note": "Installer review and long-context canon review.",
+   "src": [
+    "ROT"
+   ]
+  },
+  {
+   "id": "grok",
+   "group": "agent",
+   "label": "Grok",
+   "note": "Research, QA and filings; wrote the capillary report.",
+   "src": [
+    "UPD",
+    "CAP"
+   ]
+  },
+  {
+   "id": "codex",
+   "group": "agent",
+   "label": "Codex",
+   "note": "Informed on the ontology task.",
+   "src": [
+    "UPD"
+   ]
+  },
+  {
+   "id": "june-agent",
+   "group": "agent",
+   "label": "June",
+   "note": "Builds the Jarvis 24h runtime (C4, C5 returns).",
+   "src": [
+    "ROT"
+   ]
+  },
+  {
+   "id": "segments",
+   "group": "network",
+   "label": "Three unit segments",
+   "note": "Network design element.",
+   "src": [
+    "CAP"
+   ]
+  },
+  {
+   "id": "qr-handoff",
+   "group": "network",
+   "label": "QR-code handoff",
+   "note": "Flow is QUICK-NOW; any fee or credit is LATER.",
+   "src": [
+    "CAP"
+   ]
+  },
+  {
+   "id": "market-loop",
+   "group": "network",
+   "label": "Market-sensing loop",
+   "note": "Network design element.",
+   "src": [
+    "CAP"
+   ]
+  },
+  {
+   "id": "ledgers",
+   "group": "network",
+   "label": "Owner and lineage ledgers",
+   "note": "Every unit traces back to Lone Wolf Studios LLC; a resale adds a branch.",
+   "src": [
+    "CAP"
+   ]
+  },
+  {
+   "id": "reconnect",
+   "group": "network",
+   "label": "Reconnect rule",
+   "note": "Rule and gate check are QUICK-NOW.",
+   "src": [
+    "CAP"
+   ]
+  },
+  {
+   "id": "boot",
+   "group": "network",
+   "label": "Boot, recovery, anti-theft",
+   "note": "Network design element.",
+   "src": [
+    "CAP"
+   ]
+  },
+  {
+   "id": "strategy",
+   "group": "seat",
+   "label": "Strategy table",
+   "note": "Seat-by-seat strategy table; Jarvis sits as tiebreaker.",
+   "src": [
+    "CAP"
+   ]
+  },
+  {
+   "id": "s-rnd",
+   "group": "seat",
+   "label": "R&D and the lab",
+   "src": [
+    "CAP"
+   ]
+  },
+  {
+   "id": "s-security",
+   "group": "seat",
+   "label": "Security",
+   "src": [
+    "CAP"
+   ]
+  },
+  {
+   "id": "s-legal",
+   "group": "seat",
+   "label": "Legal and compliance",
+   "src": [
+    "CAP"
+   ]
+  },
+  {
+   "id": "s-academy",
+   "group": "seat",
+   "label": "Academy",
+   "src": [
+    "CAP"
+   ]
+  },
+  {
+   "id": "s-wonder",
+   "group": "seat",
+   "label": "Wonder",
+   "src": [
+    "CAP"
+   ]
+  },
+  {
+   "id": "s-media",
+   "group": "seat",
+   "label": "501 Media and Lone Wolf Listening",
+   "src": [
+    "CAP"
+   ]
+  },
+  {
+   "id": "s-webwatch",
+   "group": "seat",
+   "label": "Web-watch",
+   "src": [
+    "CAP"
+   ]
+  },
+  {
+   "id": "s-hall",
+   "group": "seat",
+   "label": "Hall monitor",
+   "src": [
+    "CAP"
+   ]
+  },
+  {
+   "id": "s-doom",
+   "group": "seat",
+   "label": "Worst-case doomsdayer",
+   "src": [
+    "CAP"
+   ]
+  },
+  {
+   "id": "s-marketing",
+   "group": "seat",
+   "label": "Marketing",
+   "src": [
+    "CAP"
+   ]
+  },
+  {
+   "id": "s-front",
+   "group": "seat",
+   "label": "Front office",
+   "src": [
+    "CAP"
+   ]
+  },
+  {
+   "id": "s-hr",
+   "group": "seat",
+   "label": "HR",
+   "src": [
+    "CAP"
+   ]
+  },
+  {
+   "id": "s-autonomy",
+   "group": "seat",
+   "label": "Autonomy",
+   "src": [
+    "CAP"
+   ]
+  },
+  {
+   "id": "s-profit",
+   "group": "seat",
+   "label": "Profitability",
+   "src": [
+    "CAP"
+   ]
+  },
+  {
+   "id": "s-finance",
+   "group": "seat",
+   "label": "Finance",
+   "src": [
+    "CAP"
+   ]
+  }
+ ],
+ "links": [
+  [
+   "jarvis",
+   "retrieval",
+   "answers through",
+   "ONT"
+  ],
+  [
+   "retrieval",
+   "core-graph",
+   "indexes",
+   "ONT"
+  ],
+  [
+   "retrieval",
+   "hub-corpus",
+   "indexes",
+   "UPD"
+  ],
+  [
+   "admission",
+   "hub-corpus",
+   "admits documents to",
+   "ONT"
+  ],
+  [
+   "screen",
+   "retrieval",
+   "filters",
+   "ONT"
+  ],
+  [
+   "never-enter",
+   "screen",
+   "defines",
+   "UPD"
+  ],
+  [
+   "core-graph",
+   "private-wall",
+   "bounded by",
+   "ONT"
+  ],
+  [
+   "core-graph",
+   "work-wall",
+   "bounded by",
+   "ONT"
+  ],
+  [
+   "covenant",
+   "jarvis",
+   "binds",
+   "CAP"
+  ],
+  [
+   "muse",
+   "admission",
+   "QA gate for",
+   "ONT"
+  ],
+  [
+   "muse",
+   "benchmark",
+   "authored",
+   "BEN"
+  ],
+  [
+   "claude",
+   "retrieval",
+   "fit-checked",
+   "ONT"
+  ],
+  [
+   "dot",
+   "jarvis",
+   "sequences build-out",
+   "UPD"
+  ],
+  [
+   "grok",
+   "ledgers",
+   "proposed",
+   "CAP"
+  ],
+  [
+   "june-agent",
+   "jarvis",
+   "builds runtime",
+   "ROT"
+  ],
+  [
+   "gemini",
+   "jarvis",
+   "reviews installer",
+   "ROT"
+  ],
+  [
+   "codex",
+   "jarvis",
+   "informed",
+   "UPD"
+  ],
+  [
+   "p-jarvis",
+   "jarvis",
+   "voice and head of",
+   "ROS"
+  ],
+  [
+   "p-june",
+   "jarvis",
+   "persona on roster",
+   "ROS"
+  ],
+  [
+   "p-sparky",
+   "jarvis",
+   "persona on roster",
+   "ROS"
+  ],
+  [
+   "p-sparky",
+   "segments",
+   "customer-facing build",
+   "CAP"
+  ],
+  [
+   "segments",
+   "ledgers",
+   "traced in",
+   "CAP"
+  ],
+  [
+   "qr-handoff",
+   "ledgers",
+   "writes to",
+   "CAP"
+  ],
+  [
+   "market-loop",
+   "segments",
+   "senses",
+   "CAP"
+  ],
+  [
+   "reconnect",
+   "boot",
+   "gates",
+   "CAP"
+  ],
+  [
+   "s-rnd",
+   "strategy",
+   "seat at",
+   "CAP"
+  ],
+  [
+   "s-security",
+   "strategy",
+   "seat at",
+   "CAP"
+  ],
+  [
+   "s-legal",
+   "strategy",
+   "seat at",
+   "CAP"
+  ],
+  [
+   "s-academy",
+   "strategy",
+   "seat at",
+   "CAP"
+  ],
+  [
+   "s-wonder",
+   "strategy",
+   "seat at",
+   "CAP"
+  ],
+  [
+   "s-media",
+   "strategy",
+   "seat at",
+   "CAP"
+  ],
+  [
+   "s-webwatch",
+   "strategy",
+   "seat at",
+   "CAP"
+  ],
+  [
+   "s-hall",
+   "strategy",
+   "seat at",
+   "CAP"
+  ],
+  [
+   "s-doom",
+   "strategy",
+   "seat at",
+   "CAP"
+  ],
+  [
+   "s-marketing",
+   "strategy",
+   "seat at",
+   "CAP"
+  ],
+  [
+   "s-front",
+   "strategy",
+   "seat at",
+   "CAP"
+  ],
+  [
+   "s-hr",
+   "strategy",
+   "seat at",
+   "CAP"
+  ],
+  [
+   "s-autonomy",
+   "strategy",
+   "seat at",
+   "CAP"
+  ],
+  [
+   "s-profit",
+   "strategy",
+   "seat at",
+   "CAP"
+  ],
+  [
+   "s-finance",
+   "strategy",
+   "seat at",
+   "CAP"
+  ],
+  [
+   "jarvis",
+   "strategy",
+   "tiebreaker of",
+   "CAP"
+  ]
+ ]
+}
