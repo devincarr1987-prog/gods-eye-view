@@ -1,0 +1,45 @@
+{
+  "id": "wonder-air",
+  "kind": "dataset",
+  "family": "movement",
+  "title": "Wonder: Air",
+  "provider": "Wonder Origins",
+  "description": "The Arkansas airports on the Wonder map's Air tab: commercial service airports and regional music stops.",
+  "icon": "✈",
+  "maintainer": "github:devincarr1987-prog",
+  "coverage": {
+    "countries": [
+      "US"
+    ],
+    "bbox": [
+      -94.7,
+      33,
+      -90.4,
+      36.5
+    ]
+  },
+  "source": {
+    "format": "geojson",
+    "url": "https://raw.githubusercontent.com/devincarr1987-prog/gods-eye-view/wonder-layers/wonder/geojson/air.geojson",
+    "fetch": "browser-direct",
+    "cacheSeconds": 3600
+  },
+  "display": {
+    "color": "#ffe1a0",
+    "label": "code",
+    "fields": [
+      "name",
+      "city"
+    ]
+  },
+  "licence": {
+    "name": "Lone Wolf Studios / Wonder Origins, airport list",
+    "url": "https://five-oh-one-listening-room.devinc1987.chatgpt.site/player#wonder"
+  },
+  "attribution": {
+    "text": "Wonder Origins Arrival Atlas",
+    "url": "https://five-oh-one-listening-room.devinc1987.chatgpt.site/player#wonder"
+  },
+  "status": "community",
+  "reviewed": "2026-11-28"
+}

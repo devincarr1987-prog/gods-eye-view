@@ -1,0 +1,44 @@
+{
+  "id": "wonder-places",
+  "kind": "dataset",
+  "family": "events",
+  "title": "Wonder: Places",
+  "provider": "Wonder Origins",
+  "description": "Wonder map destinations in Arkansas Lake Country and beyond: Fairfield Bay, Heber Springs, the Greers Ferry Lake film and more.",
+  "icon": "◆",
+  "maintainer": "github:devincarr1987-prog",
+  "coverage": {
+    "countries": [
+      "US"
+    ],
+    "bbox": [
+      -93.2,
+      34.4,
+      -90.5,
+      36
+    ]
+  },
+  "source": {
+    "format": "geojson",
+    "url": "https://raw.githubusercontent.com/devincarr1987-prog/gods-eye-view/wonder-layers/wonder/geojson/places.geojson",
+    "fetch": "browser-direct",
+    "cacheSeconds": 3600
+  },
+  "display": {
+    "color": "#80dbcc",
+    "label": "name",
+    "fields": [
+      "kind"
+    ]
+  },
+  "licence": {
+    "name": "Lone Wolf Studios / Wonder Origins, place list",
+    "url": "https://five-oh-one-listening-room.devinc1987.chatgpt.site/player#wonder"
+  },
+  "attribution": {
+    "text": "Wonder Origins · Lone Wolf Studios",
+    "url": "https://five-oh-one-listening-room.devinc1987.chatgpt.site/player#wonder"
+  },
+  "status": "community",
+  "reviewed": "2026-11-28"
+}
