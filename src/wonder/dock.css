@@ -1,0 +1,174 @@
+.wonder-dock {
+  position: fixed;
+  left: 12px;
+  bottom: 34px;
+  z-index: 1000;
+  font:
+    13px/1.4 system-ui,
+    sans-serif;
+  color: #ecdfc7;
+}
+.wonder-toggle {
+  background: #10161c;
+  color: #ffe1a0;
+  border: 1px solid #ffe1a066;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  cursor: pointer;
+}
+.wonder-panel {
+  display: none;
+  position: fixed;
+  right: 12px;
+  top: 72px;
+  background: #10161cee;
+  border: 1px solid #ffe1a044;
+  border-radius: 8px;
+  padding: 10px;
+  width: min(440px, calc(100vw - 24px));
+  max-height: calc(100vh - 150px);
+  overflow: auto;
+  backdrop-filter: blur(6px);
+}
+.wonder-dock.open .wonder-panel {
+  display: block;
+}
+.wonder-dock[data-pane='inside'].open .wonder-panel {
+  left: 50%;
+  right: auto;
+  transform: translateX(-50%);
+  width: min(1100px, calc(100vw - 24px));
+}
+.wonder-tabs {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+.wonder-tabs button,
+.wonder-buttons button {
+  background: #1c2630;
+  color: #ecdfc7;
+  border: 1px solid #ffffff22;
+  border-radius: 5px;
+  padding: 4px 9px;
+  cursor: pointer;
+}
+.wonder-tabs button[aria-selected='true'] {
+  border-color: #ffe1a0;
+  color: #ffe1a0;
+}
+.wonder-buttons {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+.wonder-pane h4 {
+  margin: 4px 0 6px;
+  color: #ffe1a0;
+  font-size: 13px;
+}
+.wonder-muted {
+  color: #ecdfc7aa;
+  font-size: 12px;
+  margin: 6px 0;
+}
+.wonder-status-line {
+  min-height: 1em;
+  color: #80dbcc;
+  font-size: 12px;
+  margin-top: 6px;
+}
+.wonder-graph {
+  width: 100%;
+  height: auto;
+  background: #0b1016;
+  border-radius: 6px;
+}
+.wonder-link {
+  stroke: #ffffff22;
+  stroke-width: 1;
+}
+.wonder-link.on {
+  stroke: #ffe1a0;
+  stroke-width: 2;
+}
+.wonder-node {
+  cursor: pointer;
+}
+.wonder-node text {
+  fill: #ecdfc7;
+  font-size: 11px;
+  paint-order: stroke;
+  stroke: #0b1016;
+  stroke-width: 3px;
+}
+.wonder-node:focus circle,
+.wonder-node:hover circle {
+  stroke: #fff;
+  stroke-width: 2;
+}
+.wonder-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin: 4px 0;
+}
+.wonder-chip {
+  display: inline-block;
+  border: 1px solid var(--c);
+  color: var(--c);
+  border-radius: 10px;
+  padding: 0 7px;
+  font-size: 11px;
+  margin-left: 4px;
+}
+.wonder-graph-detail {
+  margin-top: 6px;
+}
+.wonder-graph-detail a {
+  color: #80dbcc;
+}
+.wonder-src {
+  font-size: 11px;
+  color: #ecdfc7bb;
+}
+.wonder-rotation ol {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.wonder-rotation li {
+  border-top: 1px solid #ffffff14;
+  padding: 7px 0;
+}
+.wonder-row-head {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.wonder-status {
+  font-size: 10px;
+  padding: 1px 6px;
+  border-radius: 8px;
+  background: #ffffff18;
+}
+.wonder-status.blocked {
+  background: #ff8a7a33;
+  color: #ff8a7a;
+}
+.wonder-status.queued {
+  background: #7fb2ff33;
+  color: #7fb2ff;
+}
+.wonder-status.ready-for-review {
+  background: #9be38f33;
+  color: #9be38f;
+}
+.wonder-id {
+  font-family: ui-monospace, monospace;
+  font-size: 10px;
+  color: #ecdfc777;
+}
