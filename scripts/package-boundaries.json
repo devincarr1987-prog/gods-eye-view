@@ -366,7 +366,8 @@
       "src/ui/entityMark.js",
       "src/data/aircraftIcons.js",
       "src/data/vesselSprites.js",
-      "src/ui/views/panels/NearbyLists.vue"
+      "src/ui/views/panels/NearbyLists.vue",
+      "wonder/presets.json"
     ],
     "external": ["vue", "pinia", "vue-i18n"]
   },
@@ -1115,7 +1116,8 @@
       "src/i18n/locales/sv.json",
       "src/i18n/locales/uk.json",
       "src/i18n/locales/zh-CN.json",
-      "src/i18n/locales/zh-Hant.json"
+      "src/i18n/locales/zh-Hant.json",
+      "wonder/presets.json"
     ],
     "external": []
   },
@@ -1796,7 +1798,8 @@
       "src/data/youtubeLivePlayer.js",
       "src/ui/liveControls.js",
       "src/data/viewSheet.js",
-      "src/ui/contextCard.js"
+      "src/ui/contextCard.js",
+      "wonder/presets.json"
     ],
     "external": [
       "cesium",
@@ -4296,7 +4299,8 @@
       "src/ui/vueRuntime.js",
       "src/ui/stores/pointerReticle.js",
       "src/ui/i18n.js",
-      "src/ui/stores/omnibar.js"
+      "src/ui/stores/omnibar.js",
+      "wonder/presets.json"
     ],
     "external": ["vue", "pinia", "vue-i18n"]
   },
@@ -5773,7 +5777,11 @@
       "src/data/aircraftViews.js",
       "src/data/aircraftViews.json",
       "src/data/viewSheet.js",
-      "src/ui/contextCard.js"
+      "src/ui/contextCard.js",
+      "wonder/presets.json",
+      "src/library/entries/wonder-naip-aerial.json",
+      "src/library/entries/wonder-places.json",
+      "src/library/entries/wonder-air.json"
     ],
     "external": [
       "hls.js",
@@ -6650,7 +6658,8 @@
       "src/localRequestGate.mjs",
       "src/data/aircraftViews.js",
       "src/data/aircraftViews.json",
-      "src/data/viewSheet.js"
+      "src/data/viewSheet.js",
+      "wonder/presets.json"
     ],
     "external": [
       "hls.js",
@@ -6802,7 +6811,8 @@
       "src/render/cesium/sceneOcclusionProbe.js",
       "src/render/occlusion/depthProbe.js",
       "src/data/detectionOcclusion.js",
-      "src/data/viewSheet.js"
+      "src/data/viewSheet.js",
+      "wonder/presets.json"
     ],
     "external": [
       "cesium",
@@ -7278,7 +7288,8 @@
       "src/ui/stores/voice.js",
       "src/ui/stores/pointerReticle.js",
       "src/ui/i18n.js",
-      "src/ui/stores/omnibar.js"
+      "src/ui/stores/omnibar.js",
+      "wonder/presets.json"
     ],
     "external": ["vue", "pinia", "vue-i18n"]
   },
@@ -7555,7 +7566,10 @@
       "src/i18n/marker.js",
       "src/library/source.js",
       "src/keySetupCore.mjs",
-      "src/localRequestGate.mjs"
+      "src/localRequestGate.mjs",
+      "src/library/entries/wonder-naip-aerial.json",
+      "src/library/entries/wonder-places.json",
+      "src/library/entries/wonder-air.json"
     ],
     "external": ["hyparquet", "fzstd"]
   },
