@@ -1,0 +1,178 @@
+{
+ "type": "FeatureCollection",
+ "name": "Wonder: Air",
+ "source": "Extracted from the live Wonder map Air layer (arrival-atlas/map-index.mjs arkansasAirports), 2026-11-28. No coordinates were geocoded or invented.",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -94.3077656,
+     36.2815792
+    ]
+   },
+   "properties": {
+    "id": "XNA",
+    "code": "XNA",
+    "name": "Northwest Arkansas National Airport",
+    "city": "Bentonville / Fayetteville",
+    "scope": "commercial service table",
+    "source": "arrival-atlas/map-index.mjs arkansasAirports",
+    "geocoded": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -92.2247772,
+     34.7294414
+    ]
+   },
+   "properties": {
+    "id": "LIT",
+    "code": "LIT",
+    "name": "Bill and Hillary Clinton National Airport / Adams Field",
+    "city": "Little Rock",
+    "scope": "commercial service table",
+    "source": "arrival-atlas/map-index.mjs arkansasAirports",
+    "geocoded": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -94.3661089,
+     35.3366469
+    ]
+   },
+   "properties": {
+    "id": "FSM",
+    "code": "FSM",
+    "name": "Fort Smith Regional",
+    "city": "Fort Smith",
+    "scope": "commercial service table",
+    "source": "arrival-atlas/map-index.mjs arkansasAirports",
+    "geocoded": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -93.991,
+     33.4537
+    ]
+   },
+   "properties": {
+    "id": "TXK",
+    "code": "TXK",
+    "name": "Texarkana Regional-Webb Field",
+    "city": "Texarkana",
+    "scope": "commercial service table",
+    "source": "arrival-atlas/map-index.mjs arkansasAirports",
+    "geocoded": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -93.1547,
+     36.2615
+    ]
+   },
+   "properties": {
+    "id": "HRO",
+    "code": "HRO",
+    "name": "Boone County",
+    "city": "Harrison",
+    "scope": "commercial service table",
+    "source": "arrival-atlas/map-index.mjs arkansasAirports",
+    "geocoded": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -93.0962222,
+     34.4780278
+    ]
+   },
+   "properties": {
+    "id": "HOT",
+    "code": "HOT",
+    "name": "Memorial Field",
+    "city": "Hot Springs",
+    "scope": "commercial service table",
+    "source": "arrival-atlas/map-index.mjs arkansasAirports",
+    "geocoded": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -90.6464,
+     35.8317
+    ]
+   },
+   "properties": {
+    "id": "JBR",
+    "code": "JBR",
+    "name": "Jonesboro Municipal Airport",
+    "city": "Jonesboro",
+    "scope": "regional music stop",
+    "source": "arrival-atlas/map-index.mjs arkansasAirports",
+    "geocoded": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -91.93564,
+     34.17412
+    ]
+   },
+   "properties": {
+    "id": "PBF",
+    "code": "PBF",
+    "name": "Pine Bluff Regional Airport, Grider Field",
+    "city": "Pine Bluff",
+    "scope": "regional music stop",
+    "source": "arrival-atlas/map-index.mjs arkansasAirports",
+    "geocoded": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -92.8133,
+     33.221
+    ]
+   },
+   "properties": {
+    "id": "ELD",
+    "code": "ELD",
+    "name": "South Arkansas Regional Airport at Goodwin Field",
+    "city": "El Dorado",
+    "scope": "regional music stop",
+    "source": "arrival-atlas/map-index.mjs arkansasAirports",
+    "geocoded": false
+   }
+  }
+ ]
+}

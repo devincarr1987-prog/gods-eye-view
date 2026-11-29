@@ -1,0 +1,177 @@
+{
+ "type": "FeatureCollection",
+ "name": "Wonder: Places",
+ "source": "Extracted from the live Wonder map, https://five-oh-one-listening-room.devinc1987.chatgpt.site/wonder-map.mjs and /501-travel/roadbook/data.mjs, 2026-11-28. No coordinates were geocoded or invented.",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -92.1689,
+     35.5674
+    ]
+   },
+   "properties": {
+    "id": "lake",
+    "name": "Arkansas Lake Country",
+    "kind": "Wonder stop",
+    "source": "wonder-map.mjs stops[]",
+    "geocoded": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -92.1177,
+     35.8687
+    ]
+   },
+   "properties": {
+    "id": "mountain",
+    "name": "Mountain View",
+    "kind": "Wonder stop",
+    "source": "wonder-map.mjs stops[]",
+    "geocoded": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -93.0552,
+     34.5037
+    ]
+   },
+   "properties": {
+    "id": "springs",
+    "name": "Hot Springs",
+    "kind": "Wonder stop",
+    "source": "wonder-map.mjs stops[]",
+    "geocoded": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -92.2896,
+     34.7465
+    ]
+   },
+   "properties": {
+    "id": "little-rock",
+    "name": "Little Rock",
+    "kind": "Wonder stop",
+    "source": "wonder-map.mjs stops[]",
+    "geocoded": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -91.6409,
+     35.7698
+    ]
+   },
+   "properties": {
+    "id": "batesville",
+    "name": "Batesville",
+    "kind": "Wonder stop",
+    "source": "wonder-map.mjs stops[]",
+    "geocoded": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -92.2779,
+     35.5942
+    ]
+   },
+   "properties": {
+    "id": "fairfield-bay",
+    "name": "Fairfield Bay",
+    "kind": "Wonder stop",
+    "source": "wonder-map.mjs stops[]",
+    "geocoded": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -92.0313,
+     35.4915
+    ]
+   },
+   "properties": {
+    "id": "heber-springs",
+    "name": "Heber Springs",
+    "kind": "Wonder stop",
+    "source": "wonder-map.mjs stops[]",
+    "geocoded": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -92.165,
+     35.523
+    ]
+   },
+   "properties": {
+    "id": "lake-film",
+    "name": "Lake Film",
+    "kind": "Wonder stop",
+    "source": "wonder-map.mjs stops[]",
+    "geocoded": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -90.586265,
+     34.522888
+    ]
+   },
+   "properties": {
+    "id": "road-helena",
+    "name": "Helena–West Helena",
+    "kind": "American Roadbook stop",
+    "source": "501-travel/roadbook/data.mjs roadStops (state AR)",
+    "geocoded": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -93.053406,
+     34.513763
+    ]
+   },
+   "properties": {
+    "id": "road-park-11",
+    "name": "Hot Springs",
+    "kind": "American Roadbook stop",
+    "source": "501-travel/roadbook/data.mjs roadStops (state AR)",
+    "geocoded": false
+   }
+  }
+ ]
+}
