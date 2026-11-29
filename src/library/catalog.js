@@ -10,9 +10,9 @@
 import { validateLibraryCatalog } from './manifest.js';
 import ledgerRows from './ledger.json' with { type: 'json' };
 import akStatewideImagery from './entries/ak-statewide-imagery.json' with { type: 'json' };
+import amsterdamTrafficCameras from './entries/amsterdam-traffic-cameras.json' with { type: 'json' };
 import arStatewideImagery from './entries/ar-statewide-imagery.json' with { type: 'json' };
 import azStatewideImagery from './entries/az-statewide-imagery.json' with { type: 'json' };
-import amsterdamTrafficCameras from './entries/amsterdam-traffic-cameras.json' with { type: 'json' };
 import bayernDop40 from './entries/bayern-dop40.json' with { type: 'json' };
 import bismarckMandanNd from './entries/bismarck-mandan-nd.json' with { type: 'json' };
 import bkgTopplusOpen from './entries/bkg-topplus-open.json' with { type: 'json' };
@@ -49,8 +49,8 @@ import kartverketDepth from './entries/kartverket-depth.json' with { type: 'json
 import kartverketHillshade from './entries/kartverket-hillshade.json' with { type: 'json' };
 import kartverketNauticalCharts from './entries/kartverket-nautical-charts.json' with { type: 'json' };
 import kartverketTerrainRelief from './entries/kartverket-terrain-relief.json' with { type: 'json' };
-import kartverketTopoGrey from './entries/kartverket-topo-grey.json' with { type: 'json' };
 import kartverketTopo from './entries/kartverket-topo.json' with { type: 'json' };
+import kartverketTopoGrey from './entries/kartverket-topo-grey.json' with { type: 'json' };
 import kartverketToporaster from './entries/kartverket-toporaster.json' with { type: 'json' };
 import ksStatewideImagery from './entries/ks-statewide-imagery.json' with { type: 'json' };
 import kyStatewideImagery from './entries/ky-statewide-imagery.json' with { type: 'json' };
@@ -103,6 +103,9 @@ import vaStatewideImagery from './entries/va-statewide-imagery.json' with { type
 import vtStatewideImagery from './entries/vt-statewide-imagery.json' with { type: 'json' };
 import wallonieOrtho from './entries/wallonie-ortho.json' with { type: 'json' };
 import wiStatewideImagery from './entries/wi-statewide-imagery.json' with { type: 'json' };
+import wonderAir from './entries/wonder-air.json' with { type: 'json' };
+import wonderNaipAerial from './entries/wonder-naip-aerial.json' with { type: 'json' };
+import wonderPlaces from './entries/wonder-places.json' with { type: 'json' };
 import wriGlobalPowerPlants from './entries/wri-global-power-plants.json' with { type: 'json' };
 import wvStatewideImagery from './entries/wv-statewide-imagery.json' with { type: 'json' };
 
@@ -148,8 +151,8 @@ export const LIBRARY_MANIFESTS = Object.freeze([
   kartverketHillshade,
   kartverketNauticalCharts,
   kartverketTerrainRelief,
-  kartverketTopoGrey,
   kartverketTopo,
+  kartverketTopoGrey,
   kartverketToporaster,
   ksStatewideImagery,
   kyStatewideImagery,
@@ -202,6 +205,9 @@ export const LIBRARY_MANIFESTS = Object.freeze([
   vtStatewideImagery,
   wallonieOrtho,
   wiStatewideImagery,
+  wonderAir,
+  wonderNaipAerial,
+  wonderPlaces,
   wriGlobalPowerPlants,
   wvStatewideImagery,
 ]);

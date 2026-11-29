@@ -72,6 +72,12 @@ export function createStandaloneApplication({
         cesiumToken,
         loaderStatus,
       });
+      // Wonder Origins dock (presets, snapshot, Inside God's Eye, rotation).
+      import('../wonder/dock.js')
+        .then(({ mountWonderDock }) =>
+          mountWonderDock({ viewer: scene.viewer, signal: context.signal }),
+        )
+        .catch((error) => console.warn('[Wonder] dock unavailable:', error));
       catalog = createStandaloneCatalog({
         sources,
         streetLevelProviders,

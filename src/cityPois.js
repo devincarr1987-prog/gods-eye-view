@@ -3,6 +3,7 @@
  * @description The preset cities and their landmarks — plain data with no
  * Cesium, so modules that only need the names (voice cards) can import it.
  */
+import wonderPresets from '../wonder/presets.json' with { type: 'json' };
 
 /**
  * Points of Interest per city.
@@ -14,7 +15,7 @@
  *   pitch   — camera tilt in degrees (negative = looking down)
  *   buildingHeight — estimated height of landmark center above ground (meters)
  */
-export const CITY_POIS = {
+const STOCK_CITY_POIS = {
   austin: {
     name: 'Austin',
     groundElevation: 150, // meters above WGS84 ellipsoid
@@ -511,4 +512,29 @@ export const CITY_POIS = {
       },
     ],
   },
+};
+
+/**
+ * Wonder Origins camera presets (wonder/presets.json), added after the stock
+ * cities. Each needs a unique id, a name and at least one POI; the first POI
+ * is the fly-to view. Editing the JSON is enough: no code changes.
+ */
+export const WONDER_PRESET_IDS = Object.freeze(
+  wonderPresets.presets.map((preset) => preset.id),
+);
+
+export const CITY_POIS = {
+  ...STOCK_CITY_POIS,
+  ...Object.fromEntries(
+    wonderPresets.presets
+      .filter(
+        (preset) =>
+          preset.id &&
+          !Object.hasOwn(STOCK_CITY_POIS, preset.id) &&
+          preset.name &&
+          Array.isArray(preset.pois) &&
+          preset.pois.length > 0,
+      )
+      .map(({ id, ...city }) => [id, city]),
+  ),
 };
