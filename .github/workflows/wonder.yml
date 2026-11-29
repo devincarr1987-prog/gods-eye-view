@@ -1,0 +1,50 @@
+name: Wonder smoke
+
+# Free GitHub-hosted runner on a public repo; no paid runners, no secrets.
+on:
+  push:
+    branches: [wonder-layers]
+  pull_request:
+    branches: [wonder-layers]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: wonder-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  wonder:
+    name: Wonder layers, tests and build
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      PUPPETEER_SKIP_DOWNLOAD: '1'
+      GEV_REQUIRE_ALLOCATION_GATE: '0'
+    steps:
+      - name: Check out source
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - name: Use Node.js (pinned, same as Dockerfile)
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: Wonder registry in sync
+        run: npm run wonder:check
+      - name: Wonder smoke test
+        run: npm run test:wonder
+      - name: Data Library manifests
+        run: npm run library:check
+      - name: Formatting
+        run: npm run format:check
+      - name: Package boundaries
+        run: npm run check:boundaries
+      - name: Unit tests
+        run: npm test
+      - name: Production build
+        run: npm run build
