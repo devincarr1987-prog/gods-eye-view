@@ -1,0 +1,132 @@
+{
+  "$comment": "Wonder Origins layer registry. Add a layer here, then run `npm run wonder:sync`. See wonder/README.md.",
+  "rawBase": "https://raw.githubusercontent.com/devincarr1987-prog/gods-eye-view/wonder-layers/wonder/",
+  "maintainer": "github:devincarr1987-prog",
+  "reviewed": "2026-11-28",
+  "layers": [
+    {
+      "id": "wonder-naip-aerial",
+      "kind": "tiles",
+      "family": "imagery",
+      "title": "Wonder: NAIP Aerial",
+      "provider": "USGS TNM / USDA NAIP",
+      "description": "The aerial photos behind the Wonder map: USGS The National Map imagery (USDA NAIP across Arkansas), keyless tiles.",
+      "icon": "▣",
+      "coverage": {
+        "countries": [
+          "US"
+        ],
+        "bbox": [
+          -94.62,
+          33.0,
+          -89.64,
+          36.5
+        ]
+      },
+      "source": {
+        "format": "xyz",
+        "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/{z}/{y}/{x}",
+        "fetch": "browser-direct",
+        "cacheSeconds": 86400,
+        "minZoom": 6,
+        "maxZoom": 16,
+        "bounded": true
+      },
+      "display": {
+        "opacity": 1,
+        "outline": "bbox",
+        "aerial": true
+      },
+      "imagery": {
+        "type": "ortho",
+        "resolution": "About 1 m (NAIP 60 cm source, up to zoom 16)",
+        "resolutionM": 1,
+        "trueOrtho": false,
+        "vintage": "2003–present",
+        "updateCycle": "2–3 year state cycles",
+        "registry": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer"
+      },
+      "licence": {
+        "name": "Public Domain (U.S. Government work)",
+        "url": "https://naip-usdaonline.hub.arcgis.com/"
+      },
+      "attribution": {
+        "text": "USGS National Geospatial Program / USDA NAIP",
+        "url": "https://www.usgs.gov/national-map-supporting-themes"
+      }
+    },
+    {
+      "id": "wonder-places",
+      "kind": "dataset",
+      "family": "events",
+      "title": "Wonder: Places",
+      "provider": "Wonder Origins",
+      "description": "Wonder map destinations in Arkansas Lake Country and beyond: Fairfield Bay, Heber Springs, the Greers Ferry Lake film and more.",
+      "icon": "◆",
+      "file": "geojson/places.geojson",
+      "coverage": {
+        "countries": [
+          "US"
+        ],
+        "bbox": [
+          -93.2,
+          34.4,
+          -90.5,
+          36.0
+        ]
+      },
+      "display": {
+        "color": "#80dbcc",
+        "label": "name",
+        "fields": [
+          "kind"
+        ]
+      },
+      "licence": {
+        "name": "Lone Wolf Studios / Wonder Origins, place list",
+        "url": "https://five-oh-one-listening-room.devinc1987.chatgpt.site/player#wonder"
+      },
+      "attribution": {
+        "text": "Wonder Origins · Lone Wolf Studios",
+        "url": "https://five-oh-one-listening-room.devinc1987.chatgpt.site/player#wonder"
+      }
+    },
+    {
+      "id": "wonder-air",
+      "kind": "dataset",
+      "family": "movement",
+      "title": "Wonder: Air",
+      "provider": "Wonder Origins",
+      "description": "The Arkansas airports on the Wonder map's Air tab: commercial service airports and regional music stops.",
+      "icon": "✈",
+      "file": "geojson/air.geojson",
+      "coverage": {
+        "countries": [
+          "US"
+        ],
+        "bbox": [
+          -94.7,
+          33.0,
+          -90.4,
+          36.5
+        ]
+      },
+      "display": {
+        "color": "#ffe1a0",
+        "label": "code",
+        "fields": [
+          "name",
+          "city"
+        ]
+      },
+      "licence": {
+        "name": "Lone Wolf Studios / Wonder Origins, airport list",
+        "url": "https://five-oh-one-listening-room.devinc1987.chatgpt.site/player#wonder"
+      },
+      "attribution": {
+        "text": "Wonder Origins Arrival Atlas",
+        "url": "https://five-oh-one-listening-room.devinc1987.chatgpt.site/player#wonder"
+      }
+    }
+  ]
+}

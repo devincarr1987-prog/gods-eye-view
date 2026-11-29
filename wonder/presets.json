@@ -1,0 +1,67 @@
+{
+  "$comment": "Wonder Origins camera presets. Each one shows up next to the stock preset cities. Add one here; no code changes. See wonder/README.md.",
+  "presets": [
+    {
+      "id": "wonder-lake-country",
+      "name": "Wonder: Lake Country",
+      "groundElevation": 140,
+      "viewBounds": {
+        "southwest": {
+          "lat": 35.31,
+          "lng": -92.65
+        },
+        "northeast": {
+          "lat": 35.9,
+          "lng": -91.79
+        }
+      },
+      "pois": [
+        {
+          "name": "Greers Ferry Lake",
+          "lat": 35.5674,
+          "lon": -92.1689,
+          "alt": 45000,
+          "pitch": -70,
+          "heading": 0,
+          "buildingHeight": 0
+        },
+        {
+          "name": "Fairfield Bay",
+          "lat": 35.5942,
+          "lon": -92.2779,
+          "alt": 4000,
+          "pitch": -35,
+          "heading": 30,
+          "buildingHeight": 0
+        },
+        {
+          "name": "Heber Springs",
+          "lat": 35.4915,
+          "lon": -92.0313,
+          "alt": 4000,
+          "pitch": -35,
+          "heading": 330,
+          "buildingHeight": 0
+        },
+        {
+          "name": "Lake Film",
+          "lat": 35.523,
+          "lon": -92.165,
+          "alt": 3000,
+          "pitch": -30,
+          "heading": 0,
+          "buildingHeight": 0
+        },
+        {
+          "name": "Mountain View",
+          "lat": 35.8687,
+          "lon": -92.1177,
+          "alt": 5000,
+          "pitch": -35,
+          "heading": 180,
+          "buildingHeight": 0
+        }
+      ]
+    }
+  ]
+}
